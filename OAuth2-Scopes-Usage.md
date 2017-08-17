@@ -45,11 +45,11 @@ paths:
 ```
 `/pets` could be accessible only if current visitor has the scope `open`. 
 
-You should implement `current_scopes` in `example-app/demo/v1/__init__`(take flask demo as example):
+You should implement `current_scopes` on your own in `example-app/demo/v1/__init__`(take flask demo as example):
 ```
 @security.scopes_loader
 def current_scopes():
-    # flow to retrieve current user scopes
+    # flow to retrieve current visitor scopes
     return []
 ```
 
