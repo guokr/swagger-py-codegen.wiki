@@ -43,7 +43,7 @@ paths:
       security:
         - OAuth2: ['open']
 ```
-`/pets` could be accessible only if current visitor has the scope `open`. 
+That means `/pets` could be accessible only if current visitor has the scope `open`. 
 
 You should implement `current_scopes` on your own in `example-app/demo/v1/__init__`(take flask demo as example):
 ```
